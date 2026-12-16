@@ -1,0 +1,25 @@
+{
+  "name": "nouraladkar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "build:data": "node scripts/build-data.mjs"
+  },
+  "dependencies": {
+    "adhan": "^4.4.6",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
